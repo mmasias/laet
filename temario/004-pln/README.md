@@ -15,15 +15,15 @@ El **Procesamiento del Lenguaje Natural (PLN)** opera en el nivel siguiente: no 
 
 ## ¿Qué?
 
-El bloque trabaja tres capacidades fundamentales de los sistemas PLN modernos:
+El bloque trabaja tres capacidades de los sistemas PLN modernos, en orden de abstracción creciente:
 
 | Capacidad | Qué hace | Herramienta |
 |-|-|-|
+| **Tokenización, lematización y categorización gramatical** | Divide el texto en unidades, asigna a cada una su forma de diccionario y su categoría con sus rasgos morfológicos | spaCy |
 | **Reconocimiento de Entidades (NER)** | Identifica y clasifica unidades que representan objetos del mundo real: personas, organizaciones, lugares, fechas | spaCy |
 | **Extracción terminológica y similitud semántica** | Detecta candidatos a término técnico mediante patrones morfosintácticos; calcula la cercanía de significado entre palabras mediante vectores | spaCy |
-| **Evaluación de traducción automática** | Mide la coincidencia entre una traducción automática y una referencia humana; sistematiza la corrección de errores mediante post-edición | Python |
 
-Los tres niveles responden a una progresión de abstracción creciente: de la **estructura** (qué función cumple cada token) al **concepto** (qué significan y cómo se relacionan) y a la **producción** (cómo evaluar y corregir lo que el sistema genera).
+La progresión va de la **palabra** (qué forma y qué función tiene cada token) a la **referencia** (a qué objeto del mundo apunta) y al **concepto** (qué significa y con qué se relaciona).
 
 ## ¿Para qué?
 
@@ -31,30 +31,32 @@ Para el profesional de la lengua, estas técnicas habilitan tareas que ya forman
 
 | Tarea | Técnica PLN implicada |
 |-|-|
+| Contar frecuencias por palabra y no por forma | Lematización |
+| Localizar todas las formas de un verbo irregular en un corpus | Lematización |
 | Extraer automáticamente los actores de un corpus de noticias | NER |
 | Detectar datos sensibles antes de publicar un documento | NER |
-| Construir un glosario de candidatos a términos técnicos en un corpus especializado | Extracción terminológica |
+| Construir un glosario de candidatos a términos técnicos en un corpus especializado | Categorización + extracción terminológica |
 | Encontrar el equivalente más natural de un término sin conocerlo de antemano | Similitud semántica |
-| Decidir si el output de un motor de traducción es rentable de post-editar | Evaluación BLEU + PE |
-| Identificar y categorizar errores léxicos, gramaticales o de registro en una traducción automática | Post-edición profesional |
 
 ## ¿Cómo?
 
-Las tres sesiones utilizan **spaCy** sobre **Google Colab**, sin instalación local. Cada sesión sigue la misma estructura: introducción conceptual, demostración guiada, sección de auditoría crítica y reto con datos propios del alumno.
+Las tres sesiones utilizan **spaCy** sobre **Google Colab**, sin instalación local. Cada sesión sigue la misma estructura: introducción conceptual, demostración guiada, sección de auditoría crítica y reto con datos propios.
 
 | Sesión | Tema | Contenido |
 |-|-|-|
-| [Sesión 1](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/004-pln/sesion1.ipynb) | NER y escala | La mirada de la máquina: cómo un modelo identifica entidades sin reglas explícitas. Límites del modelo y auditoría de errores. |
-| [Sesión 2](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/004-pln/sesion2.ipynb) | Terminología y vectores | De la forma al concepto: extracción de términos complejos por patrones morfosintácticos y similitud semántica mediante representación vectorial. |
-| [Sesión 3](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/004-pln/sesion3.ipynb) | Traducción automática | El principio detrás de BLEU: cómo los algoritmos puntúan traducciones y por qué esa puntuación puede engañar. Post-edición con etiquetado de errores. |
+| [Sesión 1](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/004-pln/sesion1-tokenizacion.ipynb) | Tokenización y lematización | Del carácter a la palabra: por qué `\w+` no basta para cortar un texto, lema, categoría y rasgos morfológicos, frecuencias por lema. Auditoría con homonimia, verbos irregulares, clíticos y neologismos. |
+| [Sesión 2](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/004-pln/sesion2-ner.ipynb) | NER y escala | La mirada de la máquina: cómo un modelo identifica entidades sin reglas explícitas. Límites del modelo y auditoría de errores. |
+| [Sesión 3](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/004-pln/sesion3-terminologia.ipynb) | Terminología y vectores | De la forma al concepto: extracción de términos complejos por patrones morfosintácticos y similitud semántica mediante representación vectorial. |
 
-### Dinámicas
+### Dinámicas de la sesión 2
 
-- [SD1-1](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/004-pln/sesion1-dinamica1-anonimizacion.ipynb) : Sustituir entidades por marcadores, evalúa escapes y falsos positivos 
-- [SD1-2](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/004-pln/sesion1-dinamica2-mapa-poder.ipynb)  : Extraer personas, clasificar quién habla vs. quién es mencionado 
-- [SD1-3](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/004-pln/sesion1-dinamica3-trampas.ipynb) : Diseñar frases que engañen al modelo 
-- [SD1-4](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/004-pln/sesion1-dinamica4-bilingue.ipynb) : Comparar texto ES y EN 
+- [Anonimización](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/004-pln/sesion2-dinamica1-anonimizacion.ipynb): sustituir entidades por marcadores y evaluar escapes y falsos positivos.
+- [Mapa de poder](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/004-pln/sesion2-dinamica2-mapa-poder.ipynb): extraer personas y clasificar quién habla y quién es mencionado.
+- [Trampas](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/004-pln/sesion2-dinamica3-trampas.ipynb): diseñar frases que engañen al modelo.
+- [Comparación bilingüe](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/004-pln/sesion2-dinamica4-bilingue.ipynb): comparar las entidades detectadas en un texto en español y en inglés.
 
-### Alcance del bloque
+## ¿Y ahora qué?
 
-Este bloque no cubre tokenización ni POS tagging como temas independientes. Ambos conceptos aparecen de forma instrumental dentro de las sesiones (el POS tagger de spaCy se usa en la sesión 2 para detectar patrones morfosintácticos), pero no son el objeto de estudio. La decisión es de compresión curricular: el objetivo es que el alumno opere con las herramientas y desarrolle criterio profesional sobre sus resultados, no que domine la taxonomía completa del análisis morfosintáctico.
+La evaluación de traducción automática (BLEU y posedición), que en ediciones anteriores cerraba este bloque, se trabaja en [IA aplicada a la traducción y la enseñanza](../006-ia-aplicada/README.md), junto a la traducción con modelos generativos.
+
+Lenguajes formales relacionados: [JSON](../999-otrosTemas/ulxs/json.md), formato en que se intercambian habitualmente los resultados de análisis / [XML](../999-otrosTemas/ulxs/xml.md), formato de los corpus anotados / [Turtle (RDF)](../999-otrosTemas/ulxs/turtle.md), representación de entidades y relaciones como grafo.
