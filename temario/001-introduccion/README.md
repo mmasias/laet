@@ -71,13 +71,13 @@ Estas herramientas habilitan tareas que forman parte del trabajo profesional rea
 
 ### El arco del contenido
 
-El contenido se organiza en tres bloques: expresiones regulares, procesamiento de lenguaje natural e IA generativa. La secuencia no es arbitraria: cada tecnología opera a un nivel de abstracción distinto y mayor.
+El contenido se articula en torno a tres tecnologías: expresiones regulares, procesamiento de lenguaje natural e IA generativa. La secuencia no es arbitraria: cada tecnología opera a un nivel de abstracción distinto y mayor.
 
 <div align=center>
 
 |Tecnología|Nivel de abstracción|Opera sobre|Qué tocaremos|
 |-|-|-|-|
-|**Expresiones regulares**|Carácter y patrón|Forma superficial del texto|Detectar fechas, limpiar URLs, extraer menciones - en regexr.com, Google Sheets y Python|
+|**Expresiones regulares**|Carácter y patrón|Forma superficial del texto|Detectar fechas, limpiar URLs, extraer menciones - en regexr.com, Google Docs, Google Sheets y, a escala de corpus, Python|
 |**Procesamiento de Lenguaje Natural (PLN)**|Palabra y oración|Contenido lingüístico: morfología, sintaxis, entidades|Tokenizar, etiquetar categorías gramaticales, reconocer entidades - con spaCy en Google Colab|
 |**IA generativa**|Discurso y significado|Sentido, contexto y producción|Generar ejercicios, reescribir en otro registro, traducir con contexto cultural - con Claude, ChatGPT y Gemini|
 

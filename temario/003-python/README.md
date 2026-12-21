@@ -19,7 +19,7 @@ Ese salto permite cosas que las herramientas anteriores no tienen:
 
 Las dos sesiones anteriores también dejaron tres tareas sin resolver, no por falta de patrón sino por límites del motor de Sheets:
 
-**Los emojis**: no existe un patrón para "cualquier emoji" en RE2, el motor que usan las herramientas de Google. El problema no era el patrón: era la herramienta.
+**Los emojis**: el patrón por rango Unicode que los describe no funcionó tal como se escribió en las herramientas anteriores, porque cada motor escribe los puntos de código con una sintaxis distinta (`\x{1F300}` en RE2, `\u{1F300}` con el indicador `u` en JavaScript). En Python, `[\U0001F300-\U0001FAFF]` funciona sin ajustes.
 
 **Las referencias retrospectivas**: el patrón `\b(\w+) \1\b` detecta palabras duplicadas (*"de de"*, *"crece crece"*…), pero RE2 no admite `\1` por razones de eficiencia computacional.
 
@@ -38,7 +38,7 @@ El módulo `re` de Python usa un motor diferente al de Google Sheets. Los patron
 | | Google Sheets (RE2) | Python (`re`) |
 |---|:-:|:-:|
 | Referencias retrospectivas (`\1`) | No admitido | Admitido |
-| Rangos Unicode / emojis | Parcial | Completo |
+| Rangos Unicode / emojis (`[\U0001F300-\U0001FAFF]`) | Requiere otra sintaxis | Admitido tal cual |
 | Coincidencias por llamada | Primera por celda | Todas, en el corpus completo |
 | Análisis de frecuencia | Manual (COUNTIF + SUM) | `Counter` en una línea |
 

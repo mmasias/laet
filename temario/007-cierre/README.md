@@ -2,7 +2,7 @@
 
 ## ¿Por qué?
 
-Los tres bloques se han trabajado por separado, cada uno con sus propios corpus y ejercicios. En el trabajo profesional las herramientas no se eligen por bloque: se aplican sobre el mismo texto y se combinan según lo que cada una puede y no puede resolver.
+Regex, PLN e IA generativa se han presentado en bloques separados, cada uno con sus propios corpus y ejercicios, y solo se han combinado sobre tareas concretas de traducción y enseñanza. En el trabajo profesional las herramientas no se eligen por bloque: se aplican sobre el mismo texto y se combinan según lo que cada una puede y no puede resolver.
 
 ## ¿Qué?
 

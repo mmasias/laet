@@ -176,10 +176,10 @@ Ver más en -
 | Fechas dd/mm/aaaa | `\d{2}/\d{2}/\d{4}` | `12/03/2024` |
 | Texto entre comillas dobles | `"([^"]+)"` | `ghosting`, `el término 'postureo' ya aparece en corpus del CREA.` |
 | Palabras terminadas en `-ing` | `\b[a-zA-Z]+ing\b` | `ghosting` |
-| Palabras acabadas en *-ar*, *-er*, *-ir* | `\b\w+(ar\|er\|ir)\b` | `Ver` (y no `publicó` ni `aparece`: el patrón describe una terminación, no un infinitivo) |
+| Palabras acabadas en *-ar*, *-er*, *-ir* | `\b\w+(ar\|er\|ir)\b` | `Ver` (acierto en este texto; el mismo patrón captaría también *lugar* o *mujer*) |
 
 
-Las dos últimas filas muestran el límite del enfoque: `postureo` está entre comillas simples dentro de una cita entre comillas dobles, y un patrón que busca una terminación no distingue un infinitivo de un sustantivo como *lugar* o *mujer*. Se retoma en [Límites de las expresiones regulares](limites.md).
+Las filas segunda y cuarta muestran el límite del enfoque: `postureo` está entre comillas simples dentro de una cita entre comillas dobles, y un patrón que busca una terminación no distingue un infinitivo de un sustantivo como *lugar* o *mujer*. Se retoma en [Límites de las expresiones regulares](limites.md).
 
 **Normalizar** - estandarizar formatos:
 
@@ -214,7 +214,8 @@ La sintaxis presentada aquí es válida en la mayoría de entornos. Sin embargo,
 
 | Motor | Usado en | Referencia |
 |---|---|---|
-| PCRE | regexr.com, PHP, R, editores de texto | [pcre.org](https://www.pcre.org/) |
+| JavaScript | regexr.com (motor por defecto), navegadores | [MDN](https://developer.mozilla.org/es/docs/Web/JavaScript/Guide/Regular_expressions) |
+| PCRE | PHP, R, editores de texto; opcional en regexr.com | [pcre.org](https://www.pcre.org/) |
 | `re` | Python, spaCy | [docs.python.org/re](https://docs.python.org/3/library/re.html) |
 | RE2 | Go, herramientas Google | [github.com/google/re2](https://github.com/google/re2/blob/main/doc/syntax.txt) |
 
@@ -236,6 +237,6 @@ El bloque se desarrolla en documentos que van de la sintaxis a su uso en herrami
 
 </div>
 
-Tres de las tareas planteadas en hojas de cálculo quedan sin resolver por límites del motor, no del patrón. Esas tareas abren el bloque siguiente: [Python como herramienta](../003-python/README.md).
+Tres de las tareas planteadas en Google Docs y Google Sheets (emojis, palabras duplicadas, frecuencias) quedan sin resolver por límites de esas herramientas, no del patrón. Esas tareas abren el bloque siguiente: [Python como herramienta](../003-python/README.md).
 
 Lenguajes formales relacionados: [Expresiones regulares](../999-otrosTemas/ulxs/regex.md) / [BNF](../999-otrosTemas/ulxs/bnf.md) / [Markdown](../999-otrosTemas/ulxs/markdown.md)

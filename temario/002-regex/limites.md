@@ -13,8 +13,8 @@ Regex opera sobre la **forma**: secuencias de caracteres. Todo lo que dependa de
 | La tarea depende de... | Ejemplo | Por qué regex no basta | Qué usar |
 |-|-|-|-|
 | Estructura anidada | Etiquetas HTML o XML, paréntesis dentro de paréntesis, subordinadas incrustadas | Regex no puede contar aperturas y cierres ([Gramáticas formales](gramaticas.md)) | Un analizador del formato: [XPath](../999-otrosTemas/ulxs/xpath.md) para XML, una biblioteca de HTML en Python |
-| Morfología irregular | Encontrar todas las formas de *ir*: *voy*, *fue*, *iremos* | No hay un patrón común a formas que no comparten raíz | Lematización ([PLN](../004-pln/README.md)) |
-| Categoría gramatical | *Infinitivos*: `\b\w+(ar\|er\|ir)\b` captura *lugar*, *mujer*, *Ver* | El patrón describe una terminación, no una función | Etiquetado de categorías gramaticales ([PLN](../004-pln/README.md)) |
+| Morfología irregular | Encontrar todas las formas de *ir*: *voy*, *fuimos*, *iremos* | No hay un patrón común a formas que no comparten raíz | Lematización ([PLN](../004-pln/README.md)), que también falla con formas ambiguas como *fue* (*ir* o *ser*) |
+| Categoría gramatical | *Infinitivos*: `\b\w+(ar\|er\|ir)\b` captura también *lugar* y *mujer* | El patrón describe una terminación, no una función | Etiquetado de categorías gramaticales ([PLN](../004-pln/README.md)) |
 | Referente | *Santander*: ¿ciudad, banco o apellido? | La forma es idéntica en los tres casos | Reconocimiento de entidades ([PLN](../004-pln/README.md)) |
 | Sentido o registro | Detectar ironía, adaptar un texto a otro público | No hay forma superficial asociada | [IA generativa](../005-ia/README.md) |
 
@@ -36,7 +36,7 @@ También hay límites que no son de regex sino del motor que lo ejecuta, y que s
 | Límite | Dónde aparece | Solución |
 |-|-|-|
 | `\w` no reconoce letras acentuadas | regexr.com en modo JavaScript: *fenómeno* se corta en `fen` y `meno` | Clase explícita `[a-záéíóúüñA-ZÁÉÍÓÚÜÑ]` o un motor con soporte Unicode (Python) |
-| No admite referencias retrospectivas (`\1`) | Google Docs y Sheets (motor RE2) | [Python](../003-python/README.md) |
+| No admite referencias retrospectivas (`\1`) | Google Sheets (motor RE2) | [Python](../003-python/README.md) |
 | Solo devuelve la primera coincidencia | `REGEXEXTRACT` en Sheets | [Python](../003-python/README.md) |
 
 ## ¿Cómo?

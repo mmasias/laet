@@ -23,18 +23,18 @@ Partiendo de `oracion` y aplicando reglas hasta que solo quedan palabras se obti
 oracion -> sn sv -> det n sv -> el n sv -> el lingüista sv -> el lingüista v sn -> el lingüista analiza sn -> el lingüista analiza el corpus
 ```
 
-La notación usada es **BNF** (*Backus-Naur Form*, 1960): una regla por línea, `::=` para "se reescribe como", `|` para la alternativa y comillas para las palabras literales. Su variante extendida, EBNF, añade `?`, `*` y `+` con el mismo significado que en regex.
+La notación usada es **BNF** (*Backus-Naur Form*, 1960): una regla por línea, `::=` para "se reescribe como" y `|` para la alternativa. La BNF original escribe los símbolos no terminales entre ángulos (`<oracion>`); aquí se usa la variante que escriben las herramientas actuales, con los no terminales sin marcar y las palabras literales entre comillas. Las variantes extendidas (EBNF) añaden repetición y opcionalidad: la norma ISO usa `{ }` y `[ ]`, como en la [ficha de BNF](../999-otrosTemas/ulxs/bnf.md); la del W3C, que es la que usa la herramienta de la sección ¿Cómo?, usa `*`, `+` y `?` con el mismo significado que en regex.
 
 ### La jerarquía de Chomsky
 
 <div align=center>
 
-| Tipo | Lenguajes | Qué pueden describir | Notación / máquina |
-|-|-|-|-|
-| 3 | Regulares | Secuencias sin memoria: lo que viene depende solo de lo inmediato | Expresiones regulares |
-| 2 | Libres de contexto | Estructuras anidadas: paréntesis, subordinadas, etiquetas que se abren y se cierran | BNF |
-| 1 | Dependientes de contexto | Reglas que dependen de lo que rodea al símbolo, como la concordancia a distancia | Gramáticas dependientes de contexto |
-| 0 | Recursivamente enumerables | Cualquier lenguaje que una máquina pueda reconocer | Máquina de Turing |
+| Tipo | Lenguajes | Qué pueden describir | Notación | Máquina que los reconoce |
+|-|-|-|-|-|
+| 3 | Regulares | Secuencias que se reconocen con una memoria finita: un número fijo de estados, sin poder contar sin límite | Expresiones regulares | Autómata finito |
+| 2 | Libres de contexto | Estructuras anidadas: paréntesis, subordinadas, etiquetas que se abren y se cierran | BNF | Autómata de pila |
+| 1 | Dependientes de contexto | Dependencias cruzadas, como las de las subordinadas del neerlandés o del alemán suizo, donde los verbos se ordenan en el mismo orden que sus sujetos | Gramáticas dependientes de contexto | Autómata linealmente acotado |
+| 0 | Recursivamente enumerables | Cualquier lenguaje que una máquina pueda reconocer | Gramáticas sin restricciones | Máquina de Turing |
 
 </div>
 
@@ -58,7 +58,7 @@ sn ::= det n | det n "que" sn v
 
 Es el mismo motivo por el que regex no sirve para procesar HTML o XML de forma fiable: las etiquetas se anidan.
 
-**Para leer documentación técnica.** Las especificaciones de formatos (fechas ISO, direcciones de correo, lenguajes de marcado) se publican en BNF. Leerlas permite saber exactamente qué es válido sin depender de ejemplos.
+**Para leer documentación técnica.** Las especificaciones de formatos (fechas en internet, direcciones de correo, lenguajes de marcado como XML) se publican en BNF o en sus variantes (ABNF, EBNF). Leerlas permite saber exactamente qué es válido sin depender de ejemplos.
 
 **Para describir el propio regex.** La sintaxis de las expresiones regulares es a su vez un lenguaje y tiene su gramática. Los [diagramas del mapa](mapaBarroco.md) (`regex`, `token`, `unidad`, `metacaracter`...) son esa gramática dibujada: un lenguaje formal descrito con otro.
 
@@ -76,7 +76,7 @@ Proceso de trabajo:
 
 Ejemplo: fechas escritas en texto, como *12 de marzo de 2024* o *3 de abril*.
 
-```bnf
+```ebnf
 fecha ::= dia "de" mes ( "de" anio )?
 dia   ::= digito digito?
 mes   ::= "enero" | "febrero" | "marzo" | "abril" | "mayo" | "junio" | "julio" | "agosto" | "septiembre" | "octubre" | "noviembre" | "diciembre"

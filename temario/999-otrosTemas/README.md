@@ -9,7 +9,7 @@
 | Tema | Lenguajes relacionados |
 |-|-|
 | [Contexto y fundamentos](../001-introduccion/README.md) | [PlantUML](ulxs/plantuml.md) |
-| [Expresiones regulares](../002-regex/README.md) | [Expresiones regulares](ulxs/regex.md), [BNF](ulxs/bnf.md), [Markdown](ulxs/markdown.md) |
+| [Expresiones regulares](../002-regex/README.md) | [Expresiones regulares](ulxs/regex.md), [BNF](ulxs/bnf.md), [Markdown](ulxs/markdown.md), [XPath](ulxs/xpath.md) |
 | [Python como herramienta](../003-python/README.md) | [Markdown](ulxs/markdown.md), [CSV](ulxs/csv.md), [JSON](ulxs/json.md) |
 | [PLN](../004-pln/README.md) | [JSON](ulxs/json.md), [XML](ulxs/xml.md), [Turtle](ulxs/turtle.md) |
 | [IA generativa](../005-ia/README.md) | [Markdown](ulxs/markdown.md), [JSON](ulxs/json.md) |
@@ -17,4 +17,4 @@
 
 </div>
 
-Sin tema asignado: [LaTeX](ulxs/latex.md), [SGML](ulxs/sgml.md), [HTML](ulxs/html.md), [DOT](ulxs/dot.md), [ABC](ulxs/abc.md), [SVG](ulxs/svg.md), [XPath](ulxs/xpath.md), [Mermaid](ulxs/mermaid.md), [jq](ulxs/jq.md), [TOML](ulxs/toml.md).
+Sin tema asignado: [LaTeX](ulxs/latex.md), [SGML](ulxs/sgml.md), [HTML](ulxs/html.md), [DOT](ulxs/dot.md), [ABC](ulxs/abc.md), [SVG](ulxs/svg.md), [Mermaid](ulxs/mermaid.md), [jq](ulxs/jq.md), [TOML](ulxs/toml.md).
