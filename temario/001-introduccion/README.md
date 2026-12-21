@@ -83,6 +83,10 @@ El contenido se organiza en tres bloques: expresiones regulares, procesamiento d
 
 </div>
 
+Entre el primer bloque y el segundo se introduce Python, no como lenguaje que haya que aprender sino como la herramienta que permite aplicar regex a un corpus completo y usar spaCy. Tras la IA generativa, un bloque aplica las tres tecnologías a las dos salidas profesionales más directas: la traducción y la enseñanza.
+
+En paralelo, cada bloque presenta uno o varios **lenguajes formales** relacionados con lo que se trabaja (Markdown, BNF, PlantUML, XML, JSON...), recogidos en [Un lenguaje por sesión](/temario/999-otrosTemas/ulxs/README.md). Los diagramas de este documento, por ejemplo, están escritos en [PlantUML](/temario/999-otrosTemas/ulxs/plantuml.md).
+
 Cada capa construye sobre la anterior. La tabla describe niveles; el siguiente caso muestra cómo esos niveles se encadenan en un flujo de trabajo real.
 
 ### A day in the life

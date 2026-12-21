@@ -51,3 +51,9 @@ El laboratorio de esta sesión trabaja directamente con [Google AI Studio](https
 | [Sesión 3 - Prompting avanzado](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/005-ia/sesion3.ipynb) | Aprendizaje por ejemplos, razonamiento en cadena y patrones de interacción |
 
 </div>
+
+## ¿Y ahora qué?
+
+Las técnicas de encargo de este bloque se aplican a la traducción y a la creación de material didáctico en [IA aplicada a la traducción y la enseñanza](../006-ia-aplicada/README.md).
+
+Lenguajes formales relacionados: [Markdown](../999-otrosTemas/ulxs/markdown.md), formato en que los modelos generativos estructuran sus respuestas / [JSON](../999-otrosTemas/ulxs/json.md), formato habitual cuando se pide al modelo una salida procesable por programa.
