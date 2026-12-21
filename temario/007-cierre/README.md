@@ -28,4 +28,4 @@ Para comprobar qué detecta cada herramienta, qué se le escapa y por qué. Ese 
 
 El texto base es un comunicado de la Comisión Europea sobre el Reglamento de IA (2024). El trabajo se hace en un único notebook:
 
-- [Cierre: un texto, tres herramientas](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/005-cierre/cierre.ipynb)
+- [Cierre: un texto, tres herramientas](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/007-cierre/cierre.ipynb)

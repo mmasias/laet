@@ -1,4 +1,4 @@
-# Regex avanzado: Python y Colab
+# Python como herramienta
 
 ## ¿Por qué?
 
@@ -25,7 +25,7 @@ Las dos sesiones anteriores también dejaron tres tareas sin resolver, no por fa
 
 **La frecuencia**: `REGEXEXTRACT` devuelve la primera coincidencia por celda. Obtener el listado completo de términos ordenado por frecuencia era estructuralmente imposible en una hoja.
 
-Python resuelve los tres. Y son el hilo conductor de los cinco notebooks de esta sesión.
+Python resuelve los tres. Esas tres tareas recorren los cinco notebooks del bloque.
 
 ## ¿Qué?
 
@@ -70,12 +70,18 @@ Antes de abrir el primero, conviene leer el marco pedagógico que orienta la pro
 
 | Notebook | Fase | Qué se hace |
 |---|:-:|---|
-| [**00 - Entorno**](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/002-regex/colab-00-entorno.ipynb) | Orientación | Reconocer el entorno: celdas de texto, celdas de código, output. Ejecutar tres celdas. |
-| [**01 - Leer**](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/002-regex/colab-01-leer.ipynb) | Leer y ejecutar | El código está escrito. Se ejecuta y se responde: ¿qué devuelve esto, y por qué? |
-| [**02 - Modificar**](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/002-regex/colab-02-modificar.ipynb) | Modificar una línea | Tres tareas, cada una con una línea marcada para cambiar. El resto no se toca. |
-| [**03 - Completar**](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/002-regex/colab-03-completar.ipynb) | Completar huecos | Tres tareas con huecos explícitos (`___`). Un hueco por tarea. |
-| [**04 - Construir**](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/002-regex/colab-04-construir.ipynb) | Construir desde plantilla | Código completo, tarea lingüística. Patrón libre sobre el corpus o sobre uno propio. |
+| [**00 - Entorno**](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/003-python/colab-00-entorno.ipynb) | Orientación | Reconocer el entorno: celdas de texto, celdas de código, output. Ejecutar tres celdas. |
+| [**01 - Leer**](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/003-python/colab-01-leer.ipynb) | Leer y ejecutar | El código está escrito. Se ejecuta y se responde: ¿qué devuelve esto, y por qué? |
+| [**02 - Modificar**](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/003-python/colab-02-modificar.ipynb) | Modificar una línea | Tres tareas, cada una con una línea marcada para cambiar. El resto no se toca. |
+| [**03 - Completar**](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/003-python/colab-03-completar.ipynb) | Completar huecos | Tres tareas con huecos explícitos (`___`). Un hueco por tarea. |
+| [**04 - Construir**](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/003-python/colab-04-construir.ipynb) | Construir desde plantilla | Código completo, tarea lingüística. Patrón libre sobre el corpus o sobre uno propio. |
 
 </div>
 
 La separación entre celdas de texto y celdas de código en Colab resuelve una tensión del enfoque: el código queda limpio, la explicación queda en las celdas de texto. Para saber qué hace un bloque no hace falta leer Python: la celda anterior lo dice en lenguaje natural.
+
+## ¿Y ahora qué?
+
+El último notebook produce un listado de términos ordenados por frecuencia. Ese listado trata cada palabra como una cadena: *corpus* y *corpora*, o *publicó* y *publicar*, cuentan como términos distintos, y nada indica si un término es sustantivo o verbo. Resolver eso es el objeto del bloque siguiente: [Procesamiento del lenguaje natural](../004-pln/README.md).
+
+Lenguajes formales relacionados: [Markdown](../999-otrosTemas/ulxs/markdown.md), el lenguaje de las celdas de texto de Colab / [CSV](../999-otrosTemas/ulxs/csv.md) / [JSON](../999-otrosTemas/ulxs/json.md), formatos habituales para exportar resultados.
