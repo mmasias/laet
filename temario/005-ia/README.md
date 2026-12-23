@@ -45,9 +45,15 @@ El laboratorio de esta sesión trabaja directamente con [Google AI Studio](https
 
 | Notebook | Contenido |
 |-|-|
-| [Laboratorio AI Studio](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/004-ia/lab-aistudio.ipynb) | Primera aproximación: el modelo como sistema probabilístico, *system prompt*, registro, traducción y actos de habla |
-| [Sesión 1 - Fundamentos](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/004-ia/sesion1.ipynb) | Modelos de lenguaje de gran escala, temperatura y alucinaciones |
-| [Sesión 2 - Prompting básico](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/004-ia/sesion2.ipynb) | Anatomía de un *prompt* y principio C³ |
-| [Sesión 3 - Prompting avanzado](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/004-ia/sesion3.ipynb) | Aprendizaje por ejemplos, razonamiento en cadena y patrones de interacción |
+| [Laboratorio AI Studio](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/005-ia/lab-aistudio.ipynb) | Primera aproximación: el modelo como sistema probabilístico, *system prompt*, registro, traducción y actos de habla |
+| [Sesión 1 - Fundamentos](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/005-ia/sesion1.ipynb) | Modelos de lenguaje de gran escala, temperatura y alucinaciones |
+| [Sesión 2 - Prompting básico](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/005-ia/sesion2.ipynb) | Anatomía de un *prompt* y principio C³ |
+| [Sesión 3 - Prompting avanzado](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/005-ia/sesion3.ipynb) | Aprendizaje por ejemplos, razonamiento en cadena y patrones de interacción |
 
 </div>
+
+## ¿Y ahora qué?
+
+Las técnicas de encargo de este bloque se aplican a la traducción y a la creación de material didáctico en [IA aplicada a la traducción y la enseñanza](../006-ia-aplicada/README.md).
+
+Lenguajes formales relacionados: [Markdown](../999-otrosTemas/ulxs/markdown.md), formato en que los modelos generativos estructuran sus respuestas / [JSON](../999-otrosTemas/ulxs/json.md), formato habitual cuando se pide al modelo una salida procesable por programa.

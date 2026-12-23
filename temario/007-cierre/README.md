@@ -2,7 +2,7 @@
 
 ## ¿Por qué?
 
-Los tres bloques se han trabajado por separado, cada uno con sus propios corpus y ejercicios. En el trabajo profesional las herramientas no se eligen por bloque: se aplican sobre el mismo texto y se combinan según lo que cada una puede y no puede resolver.
+Regex, PLN e IA generativa se han presentado en bloques separados, cada uno con sus propios corpus y ejercicios, y solo se han combinado sobre tareas concretas de traducción y enseñanza. En el trabajo profesional las herramientas no se eligen por bloque: se aplican sobre el mismo texto y se combinan según lo que cada una puede y no puede resolver.
 
 ## ¿Qué?
 
@@ -28,4 +28,4 @@ Para comprobar qué detecta cada herramienta, qué se le escapa y por qué. Ese 
 
 El texto base es un comunicado de la Comisión Europea sobre el Reglamento de IA (2024). El trabajo se hace en un único notebook:
 
-- [Cierre: un texto, tres herramientas](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/005-cierre/cierre.ipynb)
+- [Cierre: un texto, tres herramientas](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/007-cierre/cierre.ipynb)

@@ -174,10 +174,12 @@ Ver más en -
 | Qué extraer | Regex | Encuentra |
 |---|---|---|
 | Fechas dd/mm/aaaa | `\d{2}/\d{2}/\d{4}` | `12/03/2024` |
-| Palabras entre comillas | `"([^"]+)"` | `ghosting`, `postureo` |
+| Texto entre comillas dobles | `"([^"]+)"` | `ghosting`, `el término 'postureo' ya aparece en corpus del CREA.` |
 | Palabras terminadas en `-ing` | `\b[a-zA-Z]+ing\b` | `ghosting` |
-| Verbos en infinitivo | `\b\w+(ar\|er\|ir)\b` | `publicar`, `aparecer` |
+| Palabras acabadas en *-ar*, *-er*, *-ir* | `\b\w+(ar\|er\|ir)\b` | `Ver` (acierto en este texto; el mismo patrón captaría también *lugar* o *mujer*) |
 
+
+Las filas segunda y cuarta muestran el límite del enfoque: `postureo` está entre comillas simples dentro de una cita entre comillas dobles, y un patrón que busca una terminación no distingue un infinitivo de un sustantivo como *lugar* o *mujer*. Se retoma en [Límites de las expresiones regulares](limites.md).
 
 **Normalizar** - estandarizar formatos:
 
@@ -212,7 +214,8 @@ La sintaxis presentada aquí es válida en la mayoría de entornos. Sin embargo,
 
 | Motor | Usado en | Referencia |
 |---|---|---|
-| PCRE | regexr.com, PHP, R, editores de texto | [pcre.org](https://www.pcre.org/) |
+| JavaScript | regexr.com (motor por defecto), navegadores | [MDN](https://developer.mozilla.org/es/docs/Web/JavaScript/Guide/Regular_expressions) |
+| PCRE | PHP, R, editores de texto; opcional en regexr.com | [pcre.org](https://www.pcre.org/) |
 | `re` | Python, spaCy | [docs.python.org/re](https://docs.python.org/3/library/re.html) |
 | RE2 | Go, herramientas Google | [github.com/google/re2](https://github.com/google/re2/blob/main/doc/syntax.txt) |
 
@@ -220,28 +223,20 @@ Si un patrón no funciona como se espera, conviene consultar la documentación d
 
 ## ¿Y ahora qué?
 
-El bloque se desarrolla en tres documentos, de la sintaxis a la herramienta de programación:
+El bloque se desarrolla en documentos que van de la sintaxis a su uso en herramientas ofimáticas:
 
 <div align=center>
 
 | Documento | Contenido | Material asociado |
 |-|-|-|
-| [Regex básico](basico.md) | Sintaxis fundamental y casos de uso en lingüística | [Mapa de la taxonomía](mapa.md) / [con diagramas BNF](mapaBarroco.md) / [con ejemplos sobre corpus](mapaBarrocoFarmacia.md) |
-| [Regex aplicado](aplicado.md) | Práctica con corpus reales en regexr.com y procesadores de texto | [Corpus de neologismos](corpus-neologismos.md) / [Regex en Google Sheets](aplicadoSheets.md) |
-| [Regex avanzado](avanzado.md) | Los mismos patrones ejecutados en Python sobre Google Colab | [Acerca de](disclaimer.md) |
+| [Regex básico](basico.md) | Sintaxis fundamental sobre un texto de trabajo en regexr.com | [Mapa de la taxonomía](mapa.md) / [con diagramas BNF](mapaBarroco.md) / [con ejemplos sobre corpus](mapaBarrocoFarmacia.md) |
+| [Regex aplicado](aplicado.md) | Limpiar, extraer y normalizar un corpus real en Google Docs | [Corpus de neologismos](corpus-neologismos.md) |
+| [Regex en hojas de cálculo](aplicadoSheets.md) | Las mismas operaciones con `REGEXMATCH`, `REGEXEXTRACT` y `REGEXREPLACE` | [Corpus de neologismos](corpus-neologismos.md) |
+| [Gramáticas formales](gramaticas.md) | De Chomsky a BNF: describir un lenguaje con reglas de sustitución | [BNF / EBNF](../999-otrosTemas/ulxs/bnf.md) |
+| [Límites de las expresiones regulares](limites.md) | Cuándo no usar regex y qué usar en su lugar | - |
 
 </div>
 
-Notebooks del bloque, en orden de progresión:
+Tres de las tareas planteadas en Google Docs y Google Sheets (emojis, palabras duplicadas, frecuencias) quedan sin resolver por límites de esas herramientas, no del patrón. Esas tareas abren el bloque siguiente: [Python como herramienta](../003-python/README.md).
 
-<div align=center>
-
-| Notebook | Fase |
-|-|-|
-| [00 - Entorno](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/002-regex/colab-00-entorno.ipynb) | Reconocer celdas de texto, celdas de código y salida |
-| [01 - Leer](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/002-regex/colab-01-leer.ipynb) | Ejecutar código escrito y explicar qué devuelve |
-| [02 - Modificar](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/002-regex/colab-02-modificar.ipynb) | Cambiar una sola línea por tarea |
-| [03 - Completar](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/002-regex/colab-03-completar.ipynb) | Completar los patrones que faltan |
-| [04 - Construir](https://colab.research.google.com/github/mmasias/laet/blob/main/temario/002-regex/colab-04-construir.ipynb) | Diseñar el patrón para una tarea lingüística abierta |
-
-</div>
+Lenguajes formales relacionados: [Expresiones regulares](../999-otrosTemas/ulxs/regex.md) / [BNF](../999-otrosTemas/ulxs/bnf.md) / [Markdown](../999-otrosTemas/ulxs/markdown.md)

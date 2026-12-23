@@ -60,7 +60,7 @@ A diferencia de `REGEXEXTRACT`, reemplaza todas las coincidencias, no solo la pr
 
 ## Notas sobre el motor
 
-Las tres funciones usan el motor **RE2** de Google. Las diferencias más relevantes respecto a PCRE (el motor de regexr.com):
+Las tres funciones usan el motor **RE2** de Google. Las diferencias más relevantes respecto a PCRE (disponible como opción en regexr.com, que por defecto usa el motor de JavaScript):
 
 | Característica | RE2 | PCRE |
 |---|---|---|
